@@ -1,1 +1,0 @@
-This is **chapter one** of this resource.
